@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/secfin-ts-pkce-pair-minter",
+  "version": "1.0.0",
+  "description": "Generates cryptographic OAuth 2.0 PKCE `code_verifier` and `S256` `code_challenge`.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
